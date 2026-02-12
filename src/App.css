@@ -1,0 +1,9 @@
+.Flex-Container {
+  margin: 1rem;
+  border: 1px solid black;
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+  justify-content: center;
+  border-radius: 1rem;
+}
